@@ -1,0 +1,41 @@
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: বাংলা ভাষা
+Generated Text:
+বাংলা ভাষা হয় বাংলা বাংলা হয়। পাকিস্তান হয়। বাংলা ভাষা করে। বাংলা হয়। বাংলা করে। বাংলাদেশের প্রথম বাংলা ভাষা। এই সালের ফলে বাংলাদেশের প্রথম সালের ভাষা
+
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: বাংলাদেশ
+Generated Text:
+বাংলাদেশ, ঢাকা রয়েছে, ঢাকা, ঢাকা উল্লেখযোগ্য,, ঢাকারঢাকা, ম টিভি,,,ঢাকা উল্লেখযোগ্য, বাংলাদেশ,রেডিও জাদুঘর,,, দৈনিক,
+
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: বাংলাদেশ
+Generated Text:
+বাংলাদেশ, বাংলাদেশে,, বাংলাদেশ,রেডিও,,,বাংলাদেশ,,,, বাংলাদেশেী, গ্র, ঢাকার।,, এবং টুডে, গ্র,ঢাকা
+
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: বাংলাদেশ
+Generated Text:
+বাংলাদেশ,বাংলাদেশ,ঢাকা,,, ট, ঢাকা,,,।বাংলাদেশ, কলেজ,বাংলাদেশ প্রায়,ঢাকা,ঢাকা, দৈনিক,, কলেজ,
+
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: বাংলাদেশ
+Generated Text:
+বাংলাদেশ বড়,। ঢাকা, বাংলাদেশে,,বাংলাদেশ, কলেজ, দৈনিক,ঢাকা, ঢাকা জাদুঘর,, বিজ্ঞান, হকি,,,,রেডিও,,
+
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: বাংলাদেশ
+Generated Text:
+বাংলাদেশ,। ঢাকা, দৈনিক,, ঢাকা, কলেজ,, বাংলাদেশের, বাংলাদেশ,, দৈনিক, বাংলাদেশ, গ্র,, দৈনিক, কলেজ,ঢাকা,
+
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: বাংলাদেশ
+Generated Text:
+বাংলাদেশ। বাংলাদেশ। এই শহরে। এই, বাংলাদেশ। ঢাকা মধ্যে,বাংলাদেশ,বাংলাদেশ,ঢাকা, ঢাকা ফেডারেশন, ঢাকা,ঢাকা,জগন্নাথ,, বাংলাদেশ
+
+(venv311) C:\Users\avoy4\BanglaLLM>python demo\generate_text.py
+Prompt: ঢাকা শহর
+Generated Text:
+ঢাকা শহর, ঢাকার, হকি ঢাকা, বিজ্ঞান,। ঢাকা উল্লেখযোগ্য কলেজ,,ঢাকা, বাংলাদেশের গ্র,বাংলাদেশ,।, ঢাকার, এবং, ম, কলেজ
+
+(venv311) C:\Users\avoy4\BanglaLLM>

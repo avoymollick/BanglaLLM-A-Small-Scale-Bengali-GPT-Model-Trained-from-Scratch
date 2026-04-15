@@ -1,0 +1,14 @@
+(venv311) C:\Users\avoy4\BanglaLLM>python -c "import torch; print(torch.__version__)"
+2.11.0+cpu
+
+(venv311) C:\Users\avoy4\BanglaLLM>python -c "import transformers; print(transformers.__version__)"
+5.5.4
+
+(venv311) C:\Users\avoy4\BanglaLLM>python -c "import sentencepiece; print('sentencepiece ok')"
+sentencepiece ok
+
+(venv311) C:\Users\avoy4\BanglaLLM>python -c "import datasets; print(datasets.__version__)"
+4.8.4
+
+(venv311) C:\Users\avoy4\BanglaLLM>python -c "import gradio; print(gradio.__version__)"
+6.12.0

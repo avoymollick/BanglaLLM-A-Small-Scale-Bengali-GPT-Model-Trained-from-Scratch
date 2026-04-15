@@ -1,0 +1,9 @@
+Data cleaning completed successfully.
+Input file: data/raw/bengali_data.txt
+Output file: data/clean/bengali_data_clean.txt
+
+Cleaning actions:
+- Removed empty lines
+- Removed short lines
+- Kept mostly Bengali text
+- Normalized unicode and spacing
